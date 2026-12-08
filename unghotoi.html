@@ -251,7 +251,8 @@ document.getElementById("account").textContent = ACCOUNT_NUMBER;
 document.getElementById("message").textContent = TRANSFER_MESSAGE;
 
 const qrURL =
-    `https://img.vietqr.io/image/${BANK_ID}-${ACCOUNT_NUMBER}-compact2.png?accountName=${encodeURIComponent(ACCOUNT_NAME)}&addInfo=${encodeURIComponent(TRANSFER_MESSAGE)}`;
+    `https://img.vietqr.io/image/ICB-101884515094-print.svg`;
+   // `https://img.vietqr.io/image/${BANK_ID}-${ACCOUNT_NUMBER}-compact2.png?accountName=${encodeURIComponent(ACCOUNT_NAME)}&addInfo=${encodeURIComponent(TRANSFER_MESSAGE)}`;
 
 document.getElementById("qr").src = qrURL;
 
