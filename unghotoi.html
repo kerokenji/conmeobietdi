@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Donate | CON MÈO BIẾT ĐI</title>
+<meta name="description" content="Ủng hộ Server CON MÈO BIẾT ĐI - Left 4 Dead 2 Community">
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080d13;
+    color: #fff;
+    min-height: 100vh;
+    padding: 25px 15px;
+}
+
+.container {
+    max-width: 650px;
+    margin: auto;
+}
+
+.hero {
+    text-align: center;
+    padding: 45px 20px;
+    border: 1px solid #174c4c;
+    border-radius: 20px;
+    background:
+      radial-gradient(ellipse at top, #174b48 0%, transparent 65%),
+      linear-gradient(145deg, #14232b, #0a1018);
+}
+
+.logo {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 27px;
+    letter-spacing: 2px;
+    color: #65f5d0;
+}
+
+.subtitle {
+    color: #a6b9c0;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-top: 10px;
+}
+
+.hero p {
+    color: #c3d1d4;
+    margin-top: 22px;
+    line-height: 1.7;
+}
+
+.card {
+    margin-top: 22px;
+    padding: 25px;
+    border-radius: 18px;
+    border: 1px solid #243b43;
+    background: #101922;
+}
+
+.card h2 {
+    text-align: center;
+    font-size: 19px;
+    color: #65f5d0;
+    margin-bottom: 18px;
+}
+
+.qr-box {
+    background: white;
+    border-radius: 15px;
+    padding: 15px;
+    width: 240px;
+    max-width: 100%;
+    margin: auto;
+    text-align: center;
+}
+
+.qr-box img {
+    display: block;
+    width: 100%;
+}
+
+.qr-box p {
+    color: #333;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.info {
+    margin-top: 22px;
+}
+
+.info div {
+    padding: 13px 0;
+    border-bottom: 1px solid #26353c;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.info span:first-child {
+    color: #91a7ad;
+}
+
+.info span:last-child {
+    text-align: right;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+button {
+    border: none;
+    border-radius: 10px;
+    padding: 14px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.copy {
+    width: 100%;
+    margin-top: 20px;
+    background: #55e8c0;
+    color: #071410;
+}
+
+.purpose {
+    text-align: center;
+    line-height: 2;
+    color: #bdcbd0;
+}
+
+.thanks {
+    text-align: center;
+    margin: 25px 0;
+    color: #65f5d0;
+    line-height: 1.8;
+}
+
+footer {
+    text-align: center;
+    color: #62747b;
+    font-size: 12px;
+    padding: 20px 0;
+}
+
+@media(max-width: 480px) {
+    .hero h1 { font-size: 22px; }
+    .card { padding: 19px; }
+    .info div { font-size: 13px; }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+    <header class="hero">
+        <div class="logo">🐱</div>
+        <h1>CON MÈO BIẾT ĐI</h1>
+        <div class="subtitle">LEFT 4 DEAD 2 COMMUNITY</div>
+
+        <p>
+            Một chút đóng góp của bạn sẽ giúp chúng mình
+            duy trì máy chủ và xây dựng cộng đồng ngày càng phát triển.
+        </p>
+    </header>
+
+    <section class="card">
+        <h2>❤️ ỦNG HỘ MÁY CHỦ</h2>
+
+        <div class="qr-box">
+            <img id="qr" alt="Mã QR chuyển khoản">
+            <p>QUÉT MÃ QR ĐỂ ỦNG HỘ</p>
+        </div>
+
+        <div class="info">
+            <div>
+                <span>Ngân hàng</span>
+                <span id="bankName"></span>
+            </div>
+            <div>
+                <span>Chủ tài khoản</span>
+                <span id="owner"></span>
+            </div>
+            <div>
+                <span>Số tài khoản</span>
+                <span id="account"></span>
+            </div>
+            <div>
+                <span>Nội dung</span>
+                <span id="message"></span>
+            </div>
+        </div>
+
+        <button class="copy" onclick="copyAccount()">
+            📋 SAO CHÉP SỐ TÀI KHOẢN
+        </button>
+    </section>
+
+    <section class="card">
+        <h2>🎮 TIỀN ỦNG HỘ SẼ ĐƯỢC DÙNG ĐỂ</h2>
+        <div class="purpose">
+            Duy trì máy chủ Left 4 Dead 2<br>
+            Chi phí hosting và vận hành<br>
+            Phát triển và nâng cấp server<br>
+            Xây dựng cộng đồng CON MÈO BIẾT ĐI
+        </div>
+    </section>
+
+    <div class="thanks">
+        <h2>CẢM ƠN BẠN! ❤️</h2>
+        Sự đồng hành của các bạn là động lực
+        để máy chủ tiếp tục hoạt động.
+    </div>
+
+    <footer>
+        © 2026 CON MÈO BIẾT ĐI<br>
+        Made with ❤️ for our community
+    </footer>
+
+</div>
+
+<script>
+// ==================================
+// THÔNG TIN NGÂN HÀNG - SỬA TẠI ĐÂY
+// ==================================
+
+const BANK_ID = "970422"; // Mã BIN ngân hàng
+const BANK_NAME = "MB Bank";
+const ACCOUNT_NUMBER = "0123456789";
+const ACCOUNT_NAME = "NGUYEN VAN A";
+const TRANSFER_MESSAGE = "DONATE CON MEO BIET DI";
+
+// ==================================
+
+document.getElementById("bankName").textContent = BANK_NAME;
+document.getElementById("owner").textContent = ACCOUNT_NAME;
+document.getElementById("account").textContent = ACCOUNT_NUMBER;
+document.getElementById("message").textContent = TRANSFER_MESSAGE;
+
+const qrURL =
+    `https://img.vietqr.io/image/${BANK_ID}-${ACCOUNT_NUMBER}-compact2.png?accountName=${encodeURIComponent(ACCOUNT_NAME)}&addInfo=${encodeURIComponent(TRANSFER_MESSAGE)}`;
+
+document.getElementById("qr").src = qrURL;
+
+function copyAccount() {
+    navigator.clipboard.writeText(ACCOUNT_NUMBER)
+    .then(() => alert("Đã sao chép số tài khoản!"))
+    .catch(() => alert("Không thể sao chép. Bạn hãy sao chép thủ công."));
+}
+</script>
+
+</body>
+</html>
