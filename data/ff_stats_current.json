@@ -2,5 +2,54 @@
     "meta": {
         "week": "2026-W51"
     },
-    "players": {}
+    "players": {
+        "482331255623385092": {
+            "shot": 935,
+            "shotted": 278,
+            "kills_dealt": 0,
+            "incaps_dealt": 0,
+            "deaths": 0,
+            "incaps_received": 1
+        },
+        "592742714953433148": {
+            "shot": 559,
+            "shotted": 512,
+            "kills_dealt": 1,
+            "incaps_dealt": 0,
+            "deaths": 0,
+            "incaps_received": 0
+        },
+        "453518925997670411": {
+            "shot": 350,
+            "shotted": 573,
+            "kills_dealt": 1,
+            "incaps_dealt": 1,
+            "deaths": 0,
+            "incaps_received": 0
+        },
+        "822077728278446100": {
+            "shot": 183,
+            "shotted": 171,
+            "kills_dealt": 0,
+            "incaps_dealt": 2,
+            "deaths": 1,
+            "incaps_received": 0
+        },
+        "526649486890631178": {
+            "shot": 147,
+            "shotted": 364,
+            "kills_dealt": 0,
+            "incaps_dealt": 0,
+            "deaths": 0,
+            "incaps_received": 2
+        },
+        "485098847245434881": {
+            "shot": 9,
+            "shotted": 183,
+            "kills_dealt": 0,
+            "incaps_dealt": 0,
+            "deaths": 1,
+            "incaps_received": 0
+        }
+    }
 }
