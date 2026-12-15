@@ -4,43 +4,43 @@
     },
     "players": {
         "482331255623385092": {
-            "shot": 935,
-            "shotted": 278,
-            "kills_dealt": 0,
-            "incaps_dealt": 0,
+            "shot": 2303,
+            "shotted": 1646,
+            "kills_dealt": 2,
+            "incaps_dealt": 2,
+            "deaths": 0,
+            "incaps_received": 6
+        },
+        "592742714953433148": {
+            "shot": 1251,
+            "shotted": 1103,
+            "kills_dealt": 1,
+            "incaps_dealt": 2,
             "deaths": 0,
             "incaps_received": 1
         },
-        "592742714953433148": {
-            "shot": 559,
-            "shotted": 512,
-            "kills_dealt": 1,
-            "incaps_dealt": 0,
-            "deaths": 0,
-            "incaps_received": 0
-        },
         "453518925997670411": {
-            "shot": 350,
-            "shotted": 573,
+            "shot": 1497,
+            "shotted": 1421,
             "kills_dealt": 1,
-            "incaps_dealt": 1,
-            "deaths": 0,
-            "incaps_received": 0
+            "incaps_dealt": 5,
+            "deaths": 1,
+            "incaps_received": 2
         },
         "822077728278446100": {
-            "shot": 183,
-            "shotted": 171,
+            "shot": 1463,
+            "shotted": 847,
             "kills_dealt": 0,
-            "incaps_dealt": 2,
+            "incaps_dealt": 8,
             "deaths": 1,
-            "incaps_received": 0
+            "incaps_received": 2
         },
         "526649486890631178": {
-            "shot": 147,
-            "shotted": 364,
+            "shot": 253,
+            "shotted": 578,
             "kills_dealt": 0,
             "incaps_dealt": 0,
-            "deaths": 0,
+            "deaths": 1,
             "incaps_received": 2
         },
         "485098847245434881": {
@@ -50,6 +50,30 @@
             "incaps_dealt": 0,
             "deaths": 1,
             "incaps_received": 0
+        },
+        "602009709721026576": {
+            "shot": 951,
+            "shotted": 1063,
+            "kills_dealt": 0,
+            "incaps_dealt": 2,
+            "deaths": 0,
+            "incaps_received": 1
+        },
+        "893864528050286633": {
+            "shot": 543,
+            "shotted": 906,
+            "kills_dealt": 1,
+            "incaps_dealt": 1,
+            "deaths": 0,
+            "incaps_received": 4
+        },
+        "1191549123753672715": {
+            "shot": 80,
+            "shotted": 529,
+            "kills_dealt": 0,
+            "incaps_dealt": 0,
+            "deaths": 1,
+            "incaps_received": 2
         }
     }
 }
