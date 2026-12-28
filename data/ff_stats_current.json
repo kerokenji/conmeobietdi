@@ -2,5 +2,78 @@
     "meta": {
         "week": "2026-W53"
     },
-    "players": {}
+    "players": {
+        "822077728278446100": {
+            "shot": 616,
+            "shotted": 455,
+            "kills_dealt": 1,
+            "incaps_dealt": 1,
+            "deaths": 0,
+            "incaps_received": 1
+        },
+        "592742714953433148": {
+            "shot": 615,
+            "shotted": 267,
+            "kills_dealt": 0,
+            "incaps_dealt": 1,
+            "deaths": 0,
+            "incaps_received": 0
+        },
+        "1422355999460954224": {
+            "shot": 460,
+            "shotted": 735,
+            "kills_dealt": 1,
+            "incaps_dealt": 0,
+            "deaths": 1,
+            "incaps_received": 1
+        },
+        "602009709721026576": {
+            "shot": 385,
+            "shotted": 65,
+            "kills_dealt": 0,
+            "incaps_dealt": 2,
+            "deaths": 0,
+            "incaps_received": 0
+        },
+        "453518925997670411": {
+            "shot": 358,
+            "shotted": 230,
+            "kills_dealt": 0,
+            "incaps_dealt": 1,
+            "deaths": 0,
+            "incaps_received": 0
+        },
+        "526649486890631178": {
+            "shot": 332,
+            "shotted": 488,
+            "kills_dealt": 0,
+            "incaps_dealt": 2,
+            "deaths": 0,
+            "incaps_received": 0
+        },
+        "482331255623385092": {
+            "shot": 302,
+            "shotted": 786,
+            "kills_dealt": 0,
+            "incaps_dealt": 0,
+            "deaths": 1,
+            "incaps_received": 3
+        },
+        "893864528050286633": {
+            "shot": 134,
+            "shotted": 203,
+            "kills_dealt": 0,
+            "incaps_dealt": 0,
+            "deaths": 0,
+            "incaps_received": 2
+        },
+        "1191549123753672715": {
+            "shot": 37,
+            "shotted": 95,
+            "kills_dealt": 0,
+            "incaps_dealt": 0,
+            "deaths": 0,
+            "incaps_received": 0
+        }
+    }
 }
