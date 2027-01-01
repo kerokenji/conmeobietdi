@@ -57,7 +57,7 @@
     },
     "STEAM_1:1:807756351": {
         "discord_id": "875219592564334672",
-        "ingame_name": ""
+        "ingame_name": "KhoaiGamingYT"
     },
     "STEAM_1:1:241852047": {
         "discord_id": "1076788550508494908",
@@ -169,7 +169,7 @@
     },
     "STEAM_1:1:524205977": {
         "discord_id": "482331255623385092",
-        "ingame_name": "Curren Bouquetd'or"
+        "ingame_name": "カレンブーケドール"
     },
     "STEAM_1:0:228454448": {
         "discord_id": "622122388909195275",
@@ -201,7 +201,7 @@
     },
     "STEAM_1:1:960298889": {
         "discord_id": "1472538961485234278",
-        "ingame_name": "manhvippro"
+        "ingame_name": "manhvip"
     },
     "STEAM_1:0:70516251": {
         "discord_id": "1109397978130686022",
@@ -265,7 +265,7 @@
     },
     "STEAM_1:1:925049770": {
         "discord_id": "1005453190524846203",
-        "ingame_name": "Holo 40k"
+        "ingame_name": "S.O.T.E 40K | Apothecary: Holo"
     },
     "STEAM_1:1:240976931": {
         "discord_id": "",
@@ -318,5 +318,21 @@
     "STEAM_1:0:534433454": {
         "discord_id": "947749207165501470",
         "ingame_name": "Tuấn Cùi"
+    },
+    "BOT_OR_UNKNOWN": {
+        "discord_id": "453518925997670411",
+        "ingame_name": "KeroN"
+    },
+    "STEAM_1:0:432497659": {
+        "discord_id": "493700794189742085",
+        "ingame_name": "KD4hri"
+    },
+    "STEAM_1:0:566281782": {
+        "discord_id": "525578084355801091",
+        "ingame_name": "NeotyShame"
+    },
+    "STEAM_1:0:453855952": {
+        "discord_id": "932491266074234890",
+        "ingame_name": "Death"
     }
 }
